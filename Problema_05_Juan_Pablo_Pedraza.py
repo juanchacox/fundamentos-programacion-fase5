@@ -8,8 +8,7 @@ HORAS_EQUIPO = [
     ["Ana", 8, 8, 8, 8, 8],
     ["Luis", 9, 9, 8, 9, 8],
     ["Marta", 7, 8, 7, 8, 7],
-    ["Carlos", 10, 9, 10, 9, 10],
-    ["Prueba Cero", 0, 0, 0, 0, 0]
+    ["Carlos", 10, 9, 10, 9, 10]
 ]
 
 def calcular_horas_semanales(horas):
